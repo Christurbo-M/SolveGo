@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Build files
+build/
+.crx
+
+# Test coverage
+coverage
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# macOS
+.DS_Store
+
+# Development notes and planning documents
+WEEK*.md
+PROJECT_INIT_SUMMARY.md
+UNIT_TEST_SUMMARY.md
+SOLVEGO_CHECK_REPORT.md

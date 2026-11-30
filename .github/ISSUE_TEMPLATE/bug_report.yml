@@ -1,0 +1,96 @@
+name: Bug Report
+description: 报告 bug 或问题
+labels: ["bug"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你报告 bug！请提供尽可能详细的信息，以帮助我们快速定位问题。
+
+  - type: input
+    id: title
+    attributes:
+      label: Bug 标题
+      description: 简洁地描述问题
+      placeholder: 例如：截图搜题在某些页面上无法工作
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 详细描述你遇到的问题
+      placeholder: 在这里描述问题...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 重现步骤
+      description: 描述如何重现该问题
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+      description: 应该发生什么？
+      placeholder: 描述预期的行为...
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为
+      description: 实际发生了什么？
+      placeholder: 描述实际的行为...
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 截图
+      description: 如果适用，添加屏幕截图帮助解释问题
+      placeholder: 粘贴或拖拽截图...
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境信息
+      description: 请提供环境信息
+      value: |
+        - 浏览器版本：
+        - 扩展版本：
+        - 操作系统：
+        - LLM 供应商：
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 控制台日志
+      description: 如果有错误信息，请粘贴控制台日志
+      render: javascript
+      placeholder: 粘贴日志内容...
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 检查清单
+      options:
+        - label: 我已检查是否存在相同的 issue
+          required: true
+        - label: 我已尝试最新版本的扩展
+          required: true
