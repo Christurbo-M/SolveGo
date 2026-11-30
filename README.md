@@ -8,7 +8,7 @@
 
 [English](./README.en.md) | 中文
 
-开源的 Chrome 浏览器扩展，提供 AI 智能搜题功能，支持多 LLM、平台适配和自动刷课。
+提供 AI 智能搜题功能，支持多 LLM、平台适配和自动刷课的Chrome 浏览器扩展。
 
 </div>
 
@@ -102,9 +102,9 @@ npm run build
 
 | 模型 | 供应商 | 功能 |
 |------|-------|------|
-| GPT-4o / GPT-4 Turbo | OpenAI | 高精度解题 |
-| Claude 3.5 Sonnet | Anthropic | 长上下文支持 |
-| DeepSeek Chat | DeepSeek | 中文优化 |
+| GPT | OpenAI | 高精度解题 |
+| Claude | Anthropic | 长上下文支持 |
+| DeepSeek | DeepSeek | 中文优化 |
 | Ollama | 本地 | 离线使用 |
 
 ## 📁 项目结构
@@ -154,8 +154,3 @@ dxstj/               # 大学搜题酱插件ß
 
 - Issues：[GitHub Issues](https://github.com/Christurbo-M/SolveGo/issues)
 - Discussions：[GitHub Discussions](https://github.com/Christurbo-M/SolveGo/discussions)
-- 邮箱：christurbo@example.com
-
----
-
-**Made with ❤️ by [christurbo](https://github.com/christurbo)**
