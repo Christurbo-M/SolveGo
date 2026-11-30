@@ -40,7 +40,7 @@ SolveGo 旨在通过 AI 技术帮助学生快速解答课程问题，同时支�
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/christurbo/SolveGo.git
+git clone https://github.com/Christurbo-M/SolveGo.git
 cd SolveGo
 ```
 
@@ -152,8 +152,8 @@ dxstj/               # 大学搜题酱插件ß
 
 ## 📞 联系方式
 
-- Issues：[GitHub Issues](https://github.com/christurbo/SolveGo/issues)
-- Discussions：[GitHub Discussions](https://github.com/christurbo/SolveGo/discussions)
+- Issues：[GitHub Issues](https://github.com/Christurbo-M/SolveGo/issues)
+- Discussions：[GitHub Discussions](https://github.com/Christurbo-M/SolveGo/discussions)
 - 邮箱：christurbo@example.com
 
 ---

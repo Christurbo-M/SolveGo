@@ -23,7 +23,7 @@ git clone https://github.com/YOUR_USERNAME/SolveGo.git
 cd SolveGo
 
 # 添加上游远程仓库
-git remote add upstream https://github.com/christurbo/SolveGo.git
+git remote add upstream https://github.com/Christurbo-M/SolveGo.git
 ```
 
 ### 2. 创建特性分支
@@ -308,9 +308,9 @@ src/
 
 ## 📚 有用资源
 
-- [项目主页](https://github.com/christurbo/SolveGo)
-- [Issue 跟踪](https://github.com/christurbo/SolveGo/issues)
-- [Discussions](https://github.com/christurbo/SolveGo/discussions)
+- [项目主页](https://github.com/Christurbo-M/SolveGo)
+- [Issue 跟踪](https://github.com/Christurbo-M/SolveGo/issues)
+- [Discussions](https://github.com/Christurbo-M/SolveGo/discussions)
 - [Chrome 扩展文档](https://developer.chrome.com/docs/extensions/)
 - [React 文档](https://react.dev)
 - [TypeScript 文档](https://www.typescriptlang.org/docs/)
